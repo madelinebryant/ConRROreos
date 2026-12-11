@@ -26,17 +26,40 @@ SouthEast <- read.xlsx(xlsxFile = here("SouthEast.xlsx"))
 data_RDS <- readRDS("POP.rds")
 ```
 
-### Exploring the Data
+### Data Cleaning
 ```{r}
 
 ```
 
-### Cleaning the Data
+### Question 1
 ```{r}
 
 ```
 
-## Data Analysis
+### Question 2
+```{r}
+
+```
+
+### Question 3
+
+I decided to use the WHO's age bands to compare if our sample was representative to the POP.rds file. These are the age bands
+
+1. Infants. Under 1 year (sometimes split further into neonatal sub-bands).
+2. Young children. 1 to 4 years.
+3. Older children. 5 to 9 years.
+4. Young adolescents. 10 to 14 years.
+5. Older adolescents. 15 to 19 years.
+6. Young adults. 20 to 24 years.
+7. Adults. 25 to 59 years.
+8. Older adults. 60 years and over (often tracked up to 99 or 100+)
+
+We ran out of time to do this question
+
+```{r}
+
+```
+
 
 ## Plots and Figures
 ```{r, echo=FALSE}
