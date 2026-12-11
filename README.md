@@ -10,4 +10,10 @@ Preliminary strategies:
      - Sohaib to merge files / oversee the analysis 
      - Safia to document in README file and to do final deletion/check code runs and ensure comments are user-friendly for an R beginner
      
-     
+
+Data cleaning: 
+- turned paper and pen into a single excel file 
+- we added N/A for all the no response entries 
+- changed gender, physical health, mental health and belief into a factor (and changed levels as per other datasets)
+- age as numerical class  
+- added a column to set the region as Z 
