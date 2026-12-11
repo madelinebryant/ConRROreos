@@ -13,6 +13,8 @@ if("librarian" %in% installed.packages()==FALSE) install.packages("librarian")
 librarian::shelf(here, openxlsx, knitr, prettydoc, ggplot2, cran_repo = 'https://cran.r-project.org')
 ```
 
+Accompanied by the read-me file for more details on how our time went.
+
 ## Data Set-up and Cleaning
 
 ### Downloading the Data
@@ -76,12 +78,6 @@ I decided to use the WHO's age bands to compare if our sample was representative
 We ran out of time to do this question
 
 ```{r}
-
-```
-
-
-## Plots and Figures
-```{r, echo=FALSE}
 
 ```
 
