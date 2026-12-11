@@ -2,9 +2,17 @@
 .Rhistory
 .Rapp.history
 
+data.csv
+SouthEast.xlsx
+POP.rds
+P.xlsx
+B.xlsx
+A.xlsx
+
 # Session Data files
 .RData
 .RDataTmp
+
 
 # User-specific files
 .Ruserdata
