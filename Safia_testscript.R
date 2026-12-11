@@ -52,5 +52,5 @@ str(data)
 
 glm(Belief~Physical+MH,data=data, family="binomial")
 model<-glm(Belief~Physical+MH,data=data, family="binomial")
-plot(model)
+plot(model) #allows us to visualise assumptions 
 
